@@ -5,7 +5,7 @@ Sitio del taller "Exprime la IA" de GrowUp, pensado para publicarse en GitHub Pa
 ## Contenido
 
 - `index.html`: página de inicio con el temario de las 5 sesiones de 3 horas (15 h en total).
-- `sesion-01.html` a `sesion-05.html`: guías de cada sesión. Las que aún no están listas aparecen como "Próximamente" en el índice (hoy están listas la 1 y la 2).
+- `sesion-01.html` a `sesion-05.html`: guías de cada sesión. Las que aún no están listas aparecen como "Próximamente" en el índice (hoy están listas la 1, la 2 y la 3).
 - `practica/`: páginas de práctica (directorio de proveedores y formulario), usadas con Claude en Chrome.
 - `archivo/`: guías de la versión anterior del taller (8 sesiones de 2 h), solo como respaldo.
 
