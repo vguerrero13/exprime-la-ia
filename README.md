@@ -4,25 +4,24 @@ Sitio del taller "Exprime la IA" de GrowUp, pensado para publicarse en GitHub Pa
 
 ## Contenido
 
-- `index.html` — página de inicio con el temario de las 8 sesiones (todas tienen guía disponible).
-- `sesion-01.html` a `sesion-08.html` — guías de las sesiones 1 a 8.
-- `practica/` — páginas de práctica de la Sesión 5 (directorio de proveedores y formulario), usadas con Claude en Chrome.
+- `index.html`: página de inicio con el temario de las 5 sesiones de 3 horas (15 h en total).
+- `sesion-01.html` a `sesion-05.html`: guías de cada sesión. Las que aún no están listas aparecen como "Próximamente" en el índice.
+- `practica/`: páginas de práctica (directorio de proveedores y formulario), usadas con Claude en Chrome.
+- `archivo/`: guías de la versión anterior del taller (8 sesiones de 2 h), solo como respaldo.
 
 ## Cómo publicarlo en GitHub Pages
 
-1. Entrá a [github.com](https://github.com) y creá un repositorio nuevo (puede ser público o privado — si es privado, GitHub Pages requiere un plan de pago para publicarlo).
-2. Subí el contenido de esta carpeta a ese repositorio. Si ya tenés Git configurado en tu computadora, desde esta misma carpeta podés correr:
+1. Entra a [github.com](https://github.com) y crea un repositorio nuevo (público o privado; si es privado, GitHub Pages requiere un plan de pago).
+2. Sube el contenido de esta carpeta. Desde esta carpeta puedes correr:
    ```
    git remote add origin https://github.com/TU-USUARIO/TU-REPOSITORIO.git
    git branch -M main
    git push -u origin main
    ```
-   (Este proyecto ya tiene un repositorio Git inicializado localmente con un primer commit.)
-3. En GitHub, entrá a **Settings → Pages** del repositorio.
-4. En "Source", elegí la rama `main` y la carpeta `/ (root)`.
-5. Guardá. GitHub te va a dar una URL del estilo `https://TU-USUARIO.github.io/TU-REPOSITORIO/` — esa es la que compartís con los estudiantes.
+3. En GitHub, entra a **Settings → Pages**, elige la rama `main` y la carpeta `/ (root)`, y guarda.
+4. GitHub te dará una URL como `https://TU-USUARIO.github.io/TU-REPOSITORIO/`, que es la que compartes con los estudiantes.
 
 ## Notas
 
-- Los archivos HTML son autocontenidos (sin dependencias externas más que las fuentes de Google Fonts), así que no necesitan build ni instalación de nada.
-- El logo de GrowUp está incrustado directamente en cada HTML (como imagen en base64), por eso no hay una carpeta de imágenes separada.
+- Los archivos HTML son autocontenidos (solo usan fuentes de Google Fonts), así que no necesitan build ni instalación.
+- El logo de GrowUp está incrustado en cada HTML como imagen en base64.
